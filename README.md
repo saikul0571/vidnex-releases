@@ -96,13 +96,6 @@ xattr -dr com.apple.quarantine /Applications/VidNex.app
 **软件自带片源吗？**
 不带。订阅、直播源都由你自己导入。
 
-## 关于这个仓库
-
-本仓库只放**安装包与更新清单**，源码不公开。
-
-- 每个正式版本对应一个 Release（tag `vX.Y.Z`），资产包含安装包与 `latest.json`
-- 客户端自动更新的清单地址：`https://gh-proxy.org/https://github.com/saikul0571/vidnex-releases/releases/latest/download/latest.json`
-
 ## 许可证与声明
 
 本项目自有代码 **All rights reserved**，源码不公开。随包的第三方组件按其各自许可证分发，详见安装包内 `LICENSES/`。
