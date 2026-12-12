@@ -6,8 +6,6 @@
 
 <p><b>跨平台桌面播放器</b> · 聚合电视盒子订阅、豆瓣／TMDB 元数据与弹幕，libmpv 自渲染</p>
 
-<p><sub>订阅由你自己导入，播放器只管播得稳、找得准。</sub></p>
-
 <p>
   <a href="https://github.com/saikul0571/vidnex-releases/releases/latest"><img src="https://img.shields.io/github/v/release/saikul0571/vidnex-releases?label=version&color=ff4d6d" alt="version" /></a>
   <a href="https://github.com/saikul0571/vidnex-releases/releases"><img src="https://img.shields.io/github/downloads/saikul0571/vidnex-releases/total?label=downloads&color=2f9e44" alt="downloads" /></a>
