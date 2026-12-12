@@ -40,15 +40,13 @@
 ## 截图
 
 <div align="center">
+  <p><b>首页</b> — Hero 轮播按类目混排（TMDB 趋势 / 电影 / 剧集 / 综艺），右侧是继续播放</p>
   <img src="docs/screenshots/home.png" alt="首页" />
-  <br />
-  <sub><b>首页</b> — Hero 轮播按类目混排（TMDB 趋势 / 电影 / 剧集 / 综艺），右侧是继续播放</sub>
 </div>
 
 <div align="center">
+  <p><b>详情页</b> — 顶部横图铺满、简介就地展开、下方是相似推荐；播放源按需搜索</p>
   <img src="docs/screenshots/detail.png" alt="详情页" />
-  <br />
-  <sub><b>详情页</b> — 横图铺满、简介就地展开、下方是相似推荐；播放源按需搜索</sub>
 </div>
 
 ## 特性
